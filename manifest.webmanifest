@@ -1,0 +1,18 @@
+{
+  "name": "屏東縣府公文遞送最佳路線導覽",
+  "short_name": "縣府公文導覽",
+  "description": "屏東縣政府每日公文遞送最佳路線規劃與府外電話通知工具",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f6",
+  "theme_color": "#0f766e",
+  "lang": "zh-Hant-TW",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
