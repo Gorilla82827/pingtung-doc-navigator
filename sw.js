@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pingtung-doc-nav-v1';
+const CACHE_NAME = 'pingtung-doc-nav-v2';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
